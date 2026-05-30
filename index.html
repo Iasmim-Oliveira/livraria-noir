@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Livraria Noir</title>
+    <link rel="stylesheet" href="../assets/dist/css/bootstrap.min.css">
+
+</head>
+<body>
+    <!-- Navbar -->
+    <div id="navbar-placeholder"></div>
+    
+    <script>
+        fetch('components/navbar.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('navbar-placeholder').innerHTML = data;
+            })
+            .catch(error => console.error('Erro ao carregar a navbar:', error));
+    </script>
+
+    <h1>Bem-vindo à Livraria Noir</h1>
+    <p>Explore nossa coleção de livros e encontre sua próxima leitura!</p>  
+<main class="container mt-4">
+    <div id="sessoes-site" class="row row-cols-1 row-cols-md-3 g-4">
+
+        <div class="col">
+            <div class="card h-100">
+                <div class="card-header">
+                    <h2 class="card-title mb-0">Livros disponíveis</h2>
+                </div>
+                <div class="card-body">
+                    <p class="card-text">Veja os livros disponíveis em nossa coleção.</p>
+                </div>
+                <div class="card-footer d-flex gap-2">
+                    <a href="/livros/listar.html" class="btn btn-primary">Ver livros disponíveis</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card h-100">
+                <div class="card-header">
+                    <h2 class="card-title mb-0">Cadastrar novo livro</h2>
+                </div>
+                <div class="card-body">
+                    <p class="card-text">Adicione um novo livro à nossa coleção.</p>
+                </div>
+                <div class="card-footer d-flex gap-2">
+                    <a href="/livros/cadastrar.html" class="btn btn-primary">Cadastrar novo livro</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+    
+</body>
+
+<!--footer-->
+<div id="footer-placeholder"></div>
+
+<script>
+    fetch('components/footer.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('footer-placeholder').innerHTML = data;
+        })
+        .catch(error => console.error('Erro ao carregar o footer:', error));
+</script>
+
+</html>
