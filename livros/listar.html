@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de livros disponíveis</title>
+    <link rel="stylesheet" href="../assets/dist/css/bootstrap.min.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<div id="navbar-placeholder"></div>
+
+<script>
+    fetch('../components/navbar.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('navbar-placeholder').innerHTML = data;
+        })
+        .catch(error => console.error('Erro ao carregar a navbar:', error));
+</script>
+
+<main class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h1>Lista de livros disponíveis</h1>
+        <a href="/livros/cadastrar.html" class="btn btn-primary">Cadastrar novo livro</a>
+    </div>
+
+    <div id="livros-lista" class="row row-cols-1 row-cols-md-3 g-4">
+
+        <div class="col">
+            <div class="card h-100">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">Contos de Fadas Japoneses</h5>
+                </div>
+                <div class="card-body">
+                    <p class="card-text">Autor: Yei Theodora Ozaki</p>
+                    <p class="card-text">ISBN: 978-85-359-0277-8</p>
+                </div>
+                <div class="card-footer d-flex gap-2">
+                    <button class="btn btn-sm btn-outline-secondary">Editar</button>
+                    <button class="btn btn-sm btn-outline-danger">Excluir</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card h-100">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">O Pequeno Príncipe</h5>
+                </div>
+                <div class="card-body">
+                    <p class="card-text">Autor: Antoine de Saint-Exupéry</p>
+                    <p class="card-text">ISBN: 978-85-359-0277-8</p>
+                </div>
+                <div class="card-footer d-flex gap-2">
+                    <button class="btn btn-sm btn-outline-secondary">Editar</button>
+                    <button class="btn btn-sm btn-outline-danger">Excluir</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card h-100">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">Dom Casmurro</h5>
+                </div>
+                <div class="card-body">
+                    <p class="card-text">Autor: Machado de Assis</p>
+                    <p class="card-text">ISBN: 978-85-359-0277-8</p>
+                </div>
+                <div class="card-footer d-flex gap-2">
+                    <button class="btn btn-sm btn-outline-secondary">Editar</button>
+                    <button class="btn btn-sm btn-outline-danger">Excluir</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</main>
+
+
+</body>
+<!--footer-->
+<div id="footer-placeholder"></div>
+<script>
+    fetch('../components/footer.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('footer-placeholder').innerHTML = data;
+        })
+        .catch(error => console.error('Erro ao carregar o footer:', error));
+</script>
+</html>
